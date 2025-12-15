@@ -10,9 +10,9 @@ Greedy algorithms and dynamic programming
 - `amount` is the total amount
 
 ## Run
-``bash
+```bash
 python find_coins.py
-``
+```
 
 ![Results](https://github.com/user-attachments/assets/59781ea9-8720-4287-9b96-33d979cc0b4f)
 
